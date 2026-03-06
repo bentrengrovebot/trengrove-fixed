@@ -1,0 +1,1 @@
+-- birthday and startDate columns already exist in drivers table

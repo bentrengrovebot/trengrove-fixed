@@ -1,0 +1,1 @@
+-- SOP tables already exist (created in previous session)

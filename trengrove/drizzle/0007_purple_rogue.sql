@@ -1,0 +1,1 @@
+-- trucks table already exists (created in previous session)

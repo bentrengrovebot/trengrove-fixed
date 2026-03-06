@@ -1,0 +1,1 @@
+-- projects and tasks tables already exist (created in previous session)

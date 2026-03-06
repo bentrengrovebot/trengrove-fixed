@@ -1,0 +1,118 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1772596881613,
+      "tag": "0000_dark_betty_ross",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1772597054335,
+      "tag": "0001_youthful_firebird",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1772598867943,
+      "tag": "0002_stormy_boomer",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1772602629492,
+      "tag": "0003_familiar_silver_centurion",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1772604216289,
+      "tag": "0004_sloppy_victor_mancha",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1772657808556,
+      "tag": "0005_flippant_lorna_dane",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1772658504749,
+      "tag": "0006_fluffy_toad",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1772658995699,
+      "tag": "0007_purple_rogue",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1772662049098,
+      "tag": "0008_free_sabretooth",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1772669748397,
+      "tag": "0009_next_stingray",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "5",
+      "when": 1772676319125,
+      "tag": "0010_numerous_hawkeye",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "5",
+      "when": 1772686504590,
+      "tag": "0011_bitter_rockslide",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "5",
+      "when": 1772703606416,
+      "tag": "0012_robust_eddie_brock",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "5",
+      "when": 1772704929029,
+      "tag": "0013_aberrant_microchip",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "5",
+      "when": 1772732653171,
+      "tag": "0014_secret_spitfire",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "5",
+      "when": 1772832601860,
+      "tag": "0015_curly_sister_grimm",
+      "breakpoints": true
+    }
+  ]
+}

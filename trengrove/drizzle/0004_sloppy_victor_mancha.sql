@@ -1,0 +1,1 @@
+ALTER TABLE `drivers` ADD `ipayrollId` varchar(32);
